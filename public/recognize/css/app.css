@@ -926,6 +926,13 @@ input[type="number"] { width: 90px; }
 .rnode.lost, .rnode.opaque { border-style: dashed; color: var(--muted); }
 .rnode.figurative { border-color: color-mix(in srgb, var(--ice) 45%, var(--line-2)); }
 .rmap-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: -18px 0 24px; }
+.rev-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 16px; }
+.rev-langs > .label { margin-right: 4px; }
+.rev-lang { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); padding: 7px 12px; cursor: pointer; user-select: none; color: var(--muted); font-size: 14.5px; }
+.rev-lang input { width: 15px; height: 15px; margin: 0; accent-color: var(--ice); cursor: pointer; }
+.rev-lang input:disabled { cursor: default; }
+.rev-lang.on { border-color: var(--ice); color: var(--text); }
+.rev-lang:hover { border-color: var(--ice); }
 .seg-tabs { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-2); margin-bottom: 24px; }
 .seg-tab {
   display: inline-flex; align-items: center; justify-content: center; text-align: center;
@@ -955,7 +962,7 @@ input[type="number"] { width: 90px; }
 .bys-labels {
   container-type: inline-size;
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-  width: min(100%, 480px); align-items: end;
+  width: min(100%, 480px); align-items: end; margin-inline: auto;
 }
 .bys-labels .bys-label {
   display: block; padding: 0 4px; text-align: center; text-wrap: balance;
@@ -973,7 +980,9 @@ input[type="number"] { width: 90px; }
   .bys-labels .bys-label { font-size: 10px; letter-spacing: 0.06em; }
 }
 .bys-labels .bys-label.active { color: var(--ice); }
-.bys-head .about-languages { margin-top: 10px; }
+.bys-head .about-languages { margin-top: 10px; margin-inline: auto; }
+/* Head of the article is centred (labels, language tabs, title); the paragraphs stay left-aligned. */
+.about-article .about-title { text-align: center; text-wrap: balance; margin-bottom: 22px; }
 .about-languages .seg-tab {
   display: grid; place-items: center; min-height: 50px; padding: 10px 8px;
   font-size: 13px; letter-spacing: 0.06em; text-transform: none; text-decoration: none;
@@ -2605,7 +2614,6 @@ a.ff-side:hover .ff-word { color: var(--ice); }
 
 /* Review tab: due-count badge (top tab + bottom nav) */
 .nav-badge { display: inline-block; min-width: 18px; margin-left: 6px; padding: 1px 5px; border: 1px solid var(--line-ice); color: var(--ice); font-family: var(--font-mono); font-size: 10px; line-height: 14px; letter-spacing: 0; text-align: center; vertical-align: 1px; }
-.bnav .nav-badge { position: absolute; top: 6px; left: calc(50% + 8px); margin: 0; background: var(--bg); }
 /* Cross-language hub tabs: an even grid sized by the space it gets (zoom, tablets, phones) —
    one row of 6 when the labels fit, else 3 × 2, else 2 × 3; never a ragged 5 + 1 */
 .cmp-tabs-wrap { container-type: inline-size; margin-bottom: 24px; }
