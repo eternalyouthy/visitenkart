@@ -41,6 +41,7 @@ self.GT_DATA_FILES = [
   'words_b2_more_2.js',
   'words_b2_more_3.js',
   'words_c1_society.js',
+  'words_c1_emotions.js',
   // Professional / IT & Security
   'it_security.js',
   'it_security_2.js',
@@ -198,6 +199,7 @@ self.GT_PACKS = {
       'data/en/verbs_families_3.js',
       'data/en/words_b2_everyday.js',
       'data/en/words_c1_society.js',
+      'data/en/words_c1_emotions.js',
       'data/en/enrich_fields.js',
       'data/en/pro_balance_en.js',
       'data/en/passages_en.js'
@@ -218,6 +220,7 @@ self.GT_PACKS = {
       'words_more_3.js',
       'words_more_4.js',
       'words_dec26.js',
+      'words_dec26b.js',
       'pro.js',
       'pro_more.js',
       'pro_more_2.js',
@@ -283,4 +286,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"43f897e0bb","en":"a62fd12da0","ru":"98f16764bf"};
+self.GT_BUNDLES = {"de":"0786968913","en":"aa86b248ae","ru":"8d3244e579"};

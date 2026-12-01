@@ -319,7 +319,7 @@
     var on = !!S.settings.hideBasics;
     var countTxt = on ? basicCount + ' hidden' : String(basicCount);
     return '<label class="basics-toggle" style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:13px;color:var(--muted);user-select:none;white-space:nowrap' + (extraStyle ? ';' + extraStyle : '') + '">' +
-      '<input type="checkbox" data-act="toggle-basics"' + (on ? ' checked' : '') + ' style="width:15px;height:15px;margin:0;accent-color:var(--ice);cursor:pointer">' +
+      '<input type="checkbox" data-act="toggle-basics"' + (on ? ' checked' : '') + '>' +
       '<span>Hide basics <span class="mono-muted">(' + countTxt + ')</span></span></label>';
   }
   function matchFilter(it, f) {
@@ -1727,7 +1727,7 @@
     if (tab === 'chunks') h += tagFilter();
     if (tab === 'words') {
       var wBasicN = GT.items.filter(function (it) { return GT.inTab(it, 'words') && isBasicItem(it); }).length;
-      h += '<div class="actions-row" style="margin-bottom:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px"><a class="btn" href="#/vocabulary">Search the whole catalogue (' + itemsFor('all', 'all').length + ')</a>' + basicsToggleHTML(wBasicN) + '</div>';
+      h += '<div class="actions-row" style="margin-bottom:28px;align-items:center;flex-wrap:wrap;gap:12px 24px"><a class="btn" href="#/vocabulary">Search the whole catalogue (' + itemsFor('all', 'all').length + ')</a>' + basicsToggleHTML(wBasicN) + '</div>';
     }
     var group = null, n = 0, list = GT.TOPICS[tab].filter(visibleTopic);
     list.forEach(function (t, i) {
@@ -2202,7 +2202,7 @@
     h += '</div>';
     page(h);
     var inp = $('#typeInput');
-    if (inp && window.matchMedia('(min-width: 861px)').matches) inp.focus();
+    if (inp && window.matchMedia('(min-width: 1101px)').matches) inp.focus();
     ui.keyHandler = function (e) {
       if (!rev.revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); act('reveal'); }
       else if (rev.revealed && /^[1-4]$/.test(e.key)) act('rate', { dataset: { g: e.key } });
@@ -3990,7 +3990,7 @@
     h += '</div>';
     page(h);
     var inp = $('#rdInput');
-    if (inp && window.matchMedia('(min-width: 861px)').matches) inp.focus();
+    if (inp && window.matchMedia('(min-width: 1101px)').matches) inp.focus();
     ui.keyHandler = function (e) {
       if (rd.answered === null && /^[1-4]$/.test(e.key) && opts[Number(e.key) - 1] != null) rootDrillAnswer(opts[Number(e.key) - 1]);
       else if (rd.answered !== null && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); act('rd-next'); }
@@ -5041,7 +5041,7 @@
     stopStudioTimer();
     if (timed && !S2.checked) stTimer = setInterval(studioTick, 250);
     var inp = $('#stInput');
-    if (inp && (q.kind === 'family' || window.matchMedia('(min-width: 861px)').matches)) inp.focus();
+    if (inp && (q.kind === 'family' || window.matchMedia('(min-width: 1101px)').matches)) inp.focus();
     if (q.kind === 'dictation' && !S2.checked && !q.played) { q.played = true; speak(q.say); }
     ui.keyHandler = function (e) {
       var st = studio, cq = st && st.questions[st.i];
