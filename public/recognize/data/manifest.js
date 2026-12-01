@@ -278,3 +278,5 @@ self.GT_LINK_FILES = [
   'data/links/compare.js',
   'data/links/literature.js'
 ];
+/* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
+self.GT_BUNDLES = {"de":"3178e1d5a6","en":"9968d2211a","ru":"f274f44758"};

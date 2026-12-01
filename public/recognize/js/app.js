@@ -830,7 +830,7 @@
   }
 
   /* Start page (logo): "Before You Start" article on the left, language pair + notes/updates panel on the right.
-   * On phones the panel comes first (it is what you need when you tap the logo), the article follows. */
+   * On phones (CSS order): article + buttons, Good to know, Languages, then Latest updates at the very bottom. */
   function startNotes(lang) {
     var n = (GT.START_NOTES || {})[lang];
     if (!n) return '';
@@ -871,14 +871,28 @@
       '<a class="btn" href="https://github.com/eternalyouthy/recognize" target="_blank" rel="noopener">Project on GitHub ↗</a></div>';
   }
   /* Wide "Start" button under the article: the first Words topic of the learned language that still has new cards. */
+  /* Daily goal under the Start button: new cards learned today (Know it / Learn it) against Settings → Daily goal,
+   * plus what is still due. Quiet on purpose: no chip in the top bar. */
+  function dailyGoalHTML() {
+    var goal = Number(S.settings.dailyGoal);
+    if (!(goal > 0)) return '';
+    var log = S.data.log[S.dayKey()] || {}, learned = log.learned || 0;
+    var due = dueKeys('all', S.settings.reviewDirection || 'both').length;
+    var met = learned >= goal, pct = Math.min(100, learned / goal * 100);
+    var parts = ['<span class="day-goal-new' + (met ? ' met' : '') + '">' + learned + ' / ' + goal + ' new</span>'];
+    parts.push(due ? '<a class="day-goal-due" href="#/review/all/go">' + due + ' to review →</a>' : '<span>reviews done</span>');
+    return '<div class="day-goal" lang="en"><div class="day-goal-row"><span class="label">' + (met && !due ? 'Today · goal reached ✓' : 'Today') + '</span>' +
+      '<span class="day-goal-stats">' + parts.join('<span class="day-goal-sep" aria-hidden="true">·</span>') + '</span></div>' +
+      '<div class="track-lg" role="progressbar" aria-label="Daily goal" aria-valuemin="0" aria-valuemax="' + goal + '" aria-valuenow="' + Math.min(learned, goal) + '"><i style="width:' + pct.toFixed(1) + '%"></i></div></div>';
+  }
   function startCTA() {
     var topics = (GT.TOPICS && GT.TOPICS.words) || [];
     var name = esc(langMeta().name), i, c = null;
     for (i = 0; i < topics.length; i++) { c = counts(itemsFor('words', topics[i].id)); if (c.fresh) break; }
-    if (i >= topics.length) return '<a class="bys-wide bys-start" href="#/review" lang="en">Review ' + name + ' <span aria-hidden="true">→</span></a>';
+    if (i >= topics.length) return '<a class="bys-wide bys-start" href="#/review" lang="en">Review ' + name + ' <span aria-hidden="true">→</span></a>' + dailyGoalHTML();
     var t = topics[i], begun = i > 0 || c.learning + c.known > 0;
     return '<a class="bys-wide bys-start" href="#/words/' + t.id + '/learn" lang="en" title="' + esc(t.name) + ' · ' + c.fresh + ' new words">' +
-      (begun ? 'Continue ' : 'Start learning ') + name + ' <span aria-hidden="true">→</span></a>';
+      (begun ? 'Continue ' : 'Start learning ') + name + ' <span aria-hidden="true">→</span></a>' + dailyGoalHTML();
   }
   function viewStart(requested) {
     var languages = GT.KNOW_ORDER.filter(function (lang) { return GT.ABOUT[lang]; });
@@ -917,8 +931,9 @@
       '<h1 class="about-title">' + esc(about.title) + '</h1><div class="about-body" id="bysBody">' + about.body + '</div>' +
       '<div class="bys-controls" lang="en"><button class="bys-wide bys-toggle" type="button" data-act="bys-toggle" aria-controls="bysBody" aria-expanded="' + expanded + '">' +
       (expanded ? 'Show Less ↑' : 'Read More ↓') + '</button></div>' +
-      startCTA() + authorLinks('article-author') + startNews(lang) + '</article>';
-    page('<div class="start-grid">' + panel + article + '</div>', 'start');
+      startCTA() + authorLinks('article-author') + '</article>';
+    /* Latest updates sit under the article on wide screens; on phones (CSS) they drop to the very bottom, after Good to know. */
+    page('<div class="start-grid">' + panel + '<div class="start-main">' + article + startNews(lang) + '</div></div>', 'start');
     if (restoreFocus) $('.about-languages [aria-current="page"]', mainEl).focus({ preventScroll: true });
   }
 
@@ -2499,6 +2514,7 @@
       row('Share progress between devices', 'No accounts and no database: one key moves your progress for all languages, and progress from both devices adds up.',
         '<button class="btn small" type="button" data-act="goto-progress" style="white-space:nowrap;flex-shrink:0">Go →</button>') + '</div>';
     h += '<h3 class="section-title">Learning</h3><div class="box">' +
+      row('Daily goal', 'New cards to learn per day, shown under the Start button on the start page. 0 turns it off.', '<input type="number" min="0" max="100" data-set="dailyGoal" aria-label="Daily goal" value="' + (s.dailyGoal == null ? 10 : s.dailyGoal) + '">') +
       row('New cards per session', 'How many cards "Learn new" shows.', '<input type="number" min="1" max="50" data-set="newPerSession" aria-label="New cards per session" value="' + s.newPerSession + '">') +
       row('Review direction', 'Review recognition (' + LS() + ' → ' + KS() + '), production (' + KS() + ' → ' + LS() + '), or both.', sel('reviewDirection', [['both', 'Both'], ['rec', 'Recognition only'], ['prod', 'Production only']], 'Review direction')) +
       row('Production mode', 'How production cards are asked.', sel('reviewModes', [['mix', 'Mixed'], ['meaning', 'Meaning → ' + langMeta().name + ''], ['cloze', 'Cloze sentences']], 'Production mode')) +
@@ -2968,6 +2984,7 @@
     if (el.dataset.set) {
       var k = el.dataset.set, v = el.type === 'checkbox' ? el.checked : el.value;
       if (k === 'newPerSession') { v = Math.max(1, Math.min(50, Math.round(Number(v) || 10))); el.value = v; }
+      if (k === 'dailyGoal') { v = Math.max(0, Math.min(100, Math.round(Number(v)))); if (!Number.isFinite(v)) v = 10; el.value = v; }
       if (k === 'retention' || k === 'speechRate') v = Number(v);
       S.setSetting(k, v);
       if (k === 'theme') { applyTheme(); refreshThemeRows(); }
