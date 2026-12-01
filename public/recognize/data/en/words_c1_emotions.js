@@ -44,7 +44,7 @@
       ex('He spoke about his opponents with open [[contempt]].', 'Он говорил о своих оппонентах с открытым презрением.', 'Er sprach mit offener Verachtung über seine Gegner.')),
     N('grudge', 'grudge', 'grudges', 'затаённая обида', 'der Groll',
       ex('She still bears a [[grudge]] against her old school.', 'Она до сих пор держит обиду на свою бывшую школу.', 'Sie hegt noch immer einen Groll gegen ihre alte Schule.')),
-    N('misgiving', 'misgiving', 'misgivings', 'сомнение, дурное предчувствие', 'das Bedenken',
+    N('misgiving', 'misgiving', 'misgivings', 'сомнение, дурное предчувствие', 'die Bedenken (Pl.), der Zweifel',
       ex('I had serious [[misgivings]] about lending him the money.', 'У меня были серьёзные сомнения, стоит ли давать ему деньги в долг.', 'Ich hatte ernsthafte Bedenken, ihm das Geld zu leihen.')),
     N('solace', 'solace', '', 'утешение', 'der Trost',
       ex('After the divorce, he found [[solace]] in music.', 'После развода он находил утешение в музыке.', 'Nach der Scheidung fand er Trost in der Musik.')),
@@ -54,8 +54,8 @@
       ex('He was [[seething]] after being left out of the team.', 'Он кипел от злости, когда его не взяли в команду.', 'Er kochte vor Wut, weil man ihn nicht in die Mannschaft aufgenommen hatte.')),
     V('placate', 'placate', ['placates', 'placated', 'has placated'], 'успокаивать, задабривать', 'beschwichtigen, besänftigen',
       ex('The airline offered vouchers to [[placate]] angry passengers.', 'Авиакомпания предложила ваучеры, чтобы успокоить разгневанных пассажиров.', 'Die Fluggesellschaft bot Gutscheine an, um die verärgerten Passagiere zu beschwichtigen.')),
-    V('dwell', 'dwell on', ['dwells on', 'dwelt on', 'has dwelt on'], 'зацикливаться на, постоянно возвращаться мыслями к', 'sich gedanklich aufhalten mit, nachhängen',
-      ex('Try not to [[dwell on]] the negative comments.', 'Постарайся не зацикливаться на негативных комментариях.', 'Versuch, dich nicht mit den negativen Kommentaren aufzuhalten.')),
+    V('dwell', 'dwell on', ['dwells on', 'dwelt on', 'has dwelt on'], 'зацикливаться на, постоянно возвращаться мыслями к', 'nachhängen (+ Dat.), grübeln über, nicht loskommen von',
+      ex('Try not to [[dwell on]] the negative comments.', 'Постарайся не зацикливаться на негативных комментариях.', 'Versuch, nicht ständig über die negativen Kommentare nachzugrübeln.')),
     A('wistful', 'wistful', 'грустный, тоскливый (с ностальгией)', 'wehmütig',
       ex('She gave a [[wistful]] smile as she looked at the old photos.', 'Глядя на старые фотографии, она грустно улыбнулась.', 'Beim Anblick der alten Fotos lächelte sie wehmütig.')),
     A('vindictive', 'vindictive', 'мстительный', 'rachsüchtig, nachtragend',
@@ -67,6 +67,6 @@
     A('steadfast', 'steadfast', 'непоколебимый, стойкий', 'standhaft, unerschütterlich',
       ex('She remained [[steadfast]] in her support for the reform.', 'Она оставалась непоколебимой в поддержке реформы.', 'Sie unterstützte die Reform standhaft.')),
     A('petulant', 'petulant', 'капризный, раздражительный (как ребёнок)', 'bockig, launisch',
-      ex('He gave a [[petulant]] shrug and left the room.', 'Он раздражённо пожал плечами и вышел из комнаты.', 'Er zuckte bockig mit den Schultern und verließ den Raum.'))
+      ex('He gave a [[petulant]] shrug and left the room.', 'Он обиженно пожал плечами и вышел из комнаты.', 'Er zuckte bockig mit den Schultern und verließ den Raum.'))
   ] });
 })();
