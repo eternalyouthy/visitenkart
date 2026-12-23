@@ -169,7 +169,16 @@ self.GT_DATA_FILES = [
   'literature_2.js',
   'roots_c1_2.js',
   'grammar_c1_plus_2.js',
-  'passages_de_4.js'
+  'passages_de_4.js',
+  'words_c1_themes_3.js',
+  'words_c1_more_2.js',
+  'pro_c1_3.js',
+  'expressions_c1_3.js',
+  'chunks_c1_3.js',
+  'literature_3.js',
+  'roots_c1_3.js',
+  'grammar_c1_plus_3.js',
+  'passages_de_5.js'
 ];
 
 self.GT_PACKS = {
@@ -239,7 +248,9 @@ self.GT_PACKS = {
       'data/en/words_b2_plus.js', 'data/en/words_c1_people_politics_arts.js', 'data/en/words_c1_vivid_digital.js', 'data/en/pro_c1.js',
       'data/en/expressions_c1.js', 'data/en/verbs_families_4.js', 'data/en/grammar_c1_plus.js', 'data/en/passages_en_3.js',
       'data/en/words_c1_themes.js', 'data/en/words_c1_themes_2.js', 'data/en/words_c1_more.js', 'data/en/pro_c1_2.js',
-      'data/en/expressions_c1_2.js', 'data/en/literature_2.js', 'data/en/verbs_families_5.js', 'data/en/grammar_c1_plus_2.js', 'data/en/passages_en_4.js'
+      'data/en/expressions_c1_2.js', 'data/en/literature_2.js', 'data/en/verbs_families_5.js', 'data/en/grammar_c1_plus_2.js', 'data/en/passages_en_4.js',
+      'data/en/words_c1_themes_3.js', 'data/en/words_c1_more_2.js', 'data/en/pro_c1_3.js', 'data/en/expressions_c1_3.js', 'data/en/chunks_c1_3.js',
+      'data/en/literature_3.js', 'data/en/verbs_families_6.js', 'data/en/grammar_c1_plus_3.js', 'data/en/passages_en_5.js'
     ]
   },
   // Russian: written natively for the shared engine (target `t`, glosses en/de, explanations { en, de }).
@@ -323,4 +334,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"f7629b41f3","en":"d338c785b8","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"28fe70fcd8","en":"c1712d5cd8","ru":"19385eeccd"};
