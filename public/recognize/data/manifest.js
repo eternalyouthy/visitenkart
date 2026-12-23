@@ -323,4 +323,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"4be9f14939","en":"cdffa600a3","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"f7629b41f3","en":"d338c785b8","ru":"19385eeccd"};
