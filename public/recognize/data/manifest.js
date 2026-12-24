@@ -345,4 +345,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"78fadaf928","en":"a7771c5cce","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"c6bbc18d73","en":"a6d6c50abc","ru":"19385eeccd"};
