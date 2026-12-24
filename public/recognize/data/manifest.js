@@ -341,6 +341,7 @@ self.GT_LINK_FILES = [
   'data/links/families.js',
   'data/links/forms_cross.js',
   'data/links/compare.js',
+  'data/links/false_friends_2.js',
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
