@@ -259,7 +259,7 @@ self.GT_PACKS = {
       'data/en/literature_3.js', 'data/en/verbs_families_6.js', 'data/en/grammar_c1_plus_3.js', 'data/en/passages_en_5.js',
       'data/en/words_c1_more_3.js', 'data/en/words_c1_more_4.js', 'data/en/pro_c1_4.js',
       'data/en/texts_en.js',
-      'data/en/practice_en.js',
+      'data/en/practice_en.js', 'data/en/gov_verbs.js',
       'data/en/grammar_practice_2.js'
     ]
   },
@@ -344,4 +344,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"b4e57c1619","en":"52d6d3095e","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"b4e57c1619","en":"9b01b4287c","ru":"19385eeccd"};
