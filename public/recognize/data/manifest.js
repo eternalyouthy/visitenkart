@@ -187,6 +187,7 @@ self.GT_DATA_FILES = [
   'words_b2_everyday_3.js', 'words_b2_everyday_4.js',
   'texts_de.js', 'texts_de_2.js', 'texts_de_3.js', 'models_de.js',
   'job_extra_1.js', 'job_extra_2.js', 'job_extra_3.js', 'job_extra_4.js',
+  'words_extra_1.js', 'words_extra_2.js',
   'practice_de.js', 'colloc_de.js', 'similar_de.js', 'questions_de.js',
   'grammar_practice_2.js'
 ];
@@ -267,6 +268,7 @@ self.GT_PACKS = {
        'data/en/words_b2_everyday_3.js', 'data/en/words_b2_everyday_4.js',
       'data/en/texts_en.js', 'data/en/texts_en_2.js', 'data/en/texts_en_3.js', 'data/en/models_en.js',
       'data/en/job_extra_1.js', 'data/en/job_extra_2.js', 'data/en/job_extra_3.js', 'data/en/job_extra_4.js',
+      'data/en/words_extra_1.js', 'data/en/words_extra_2.js', 'data/en/words_extra_3.js',
       'data/en/practice_en.js', 'data/en/colloc_en.js', 'data/en/similar_en.js', 'data/en/questions_en.js', 'data/en/gov_verbs.js',
       'data/en/grammar_practice_2.js'
     ]
@@ -353,4 +355,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"b56ec2ceb3","en":"5e399a289d","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"144fa7f870","en":"7f9064cf41","ru":"19385eeccd"};
