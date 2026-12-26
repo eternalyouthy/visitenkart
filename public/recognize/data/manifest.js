@@ -297,6 +297,7 @@ self.GT_PACKS = {
       'words_more_4.js',
       'words_dec26.js',
       'words_dec26b.js',
+      'words_core_1.js', 'words_core_2.js', 'words_core_3.js', 'words_core_4.js',
       'pro.js',
       'pro_more.js',
       'pro_more_2.js',
@@ -363,4 +364,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"bf4443ee5d","en":"f0b8ee48cb","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"bf4443ee5d","en":"f0b8ee48cb","ru":"72786cbe2a"};
