@@ -274,6 +274,7 @@ self.GT_PACKS = {
       'data/en/words_extra_1.js', 'data/en/words_extra_2.js', 'data/en/words_extra_3.js',
       'data/en/words_extra_4.js', 'data/en/words_extra_5.js', 'data/en/words_extra_6.js', 'data/en/words_extra_7.js', 'data/en/words_extra_8.js', 'data/en/words_extra_9.js', 'data/en/words_extra_10.js',
       'data/en/roots_extra_1.js', 'data/en/roots_extra_2.js', 'data/en/roots_extra_3.js', 'data/en/roots_extra_4.js',
+      'data/en/chunks_extra_1.js', 'data/en/chunks_extra_2.js', 'data/en/chunks_extra_3.js',
       'data/en/practice_en.js', 'data/en/colloc_en.js', 'data/en/similar_en.js', 'data/en/questions_en.js', 'data/en/gov_verbs.js',
       'data/en/grammar_practice_2.js'
     ]
@@ -360,4 +361,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"e3208fda68","en":"1f89ddde0e","ru":"19385eeccd"};
+self.GT_BUNDLES = {"de":"e3208fda68","en":"d2fa152deb","ru":"19385eeccd"};
