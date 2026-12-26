@@ -350,7 +350,8 @@ self.GT_PACKS = {
       'pro_balance_ru.js',
       'passages_ru.js',
       'memberships_dec26.js',
-      'words_extra_1.js', 'words_extra_2.js', 'words_extra_3.js', 'words_extra_4.js', 'words_extra_5.js'
+      'words_extra_1.js', 'words_extra_2.js', 'words_extra_3.js', 'words_extra_4.js', 'words_extra_5.js',
+      'roots_extra_1.js', 'roots_extra_2.js', 'roots_extra_3.js'
     ]
   }
 };
@@ -365,4 +366,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"bf4443ee5d","en":"f0b8ee48cb","ru":"199ff4fd9b"};
+self.GT_BUNDLES = {"de":"bf4443ee5d","en":"f0b8ee48cb","ru":"f9c35e07e5"};
