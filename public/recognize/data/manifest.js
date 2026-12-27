@@ -353,7 +353,8 @@ self.GT_PACKS = {
       'words_extra_1.js', 'words_extra_2.js', 'words_extra_3.js', 'words_extra_4.js', 'words_extra_5.js',
       'roots_extra_1.js', 'roots_extra_2.js', 'roots_extra_3.js',
       'chunks_extra_1.js', 'expressions_extra_1.js',
-      'job_extra_1.js', 'job_extra_2.js', 'job_extra_3.js', 'job_extra_4.js'
+      'job_extra_1.js', 'job_extra_2.js', 'job_extra_3.js', 'job_extra_4.js',
+      'passages_ru_2.js', 'passages_ru_3.js'
     ]
   }
 };
@@ -368,4 +369,4 @@ self.GT_LINK_FILES = [
   'data/links/literature.js'
 ];
 /* GT_BUNDLES (added by tools/build-bundles.cjs at deploy) */
-self.GT_BUNDLES = {"de":"bf4443ee5d","en":"f0b8ee48cb","ru":"843f4ff696"};
+self.GT_BUNDLES = {"de":"bf4443ee5d","en":"f0b8ee48cb","ru":"df6d9cbb66"};
